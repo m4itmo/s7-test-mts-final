@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Dec 09 19:07:01 UTC 2026","Wed Dec 09 19:07:02 UTC 2026","770","","ru.mts.itmo.finalwork.ApiStudentTest","","ru.mts.itmo.finalwork.ApiStudentTest","API03_anotherUserCannotRead","API03: bob не может прочитать чужой заказ",""
+"passed","Wed Dec 09 19:07:02 UTC 2026","Wed Dec 09 19:07:04 UTC 2026","2036","","ru.mts.itmo.finalwork.UiStudentTest","","ru.mts.itmo.finalwork.UiStudentTest","UI01_createAndCancelInBrowser","UI01: создание заказа на 3 единицы, просмотр и отмена в Chromium",""
+"passed","Wed Dec 09 19:07:02 UTC 2026","Wed Dec 09 19:07:02 UTC 2026","2","","ru.mts.itmo.finalwork.UnitStudentTest","","ru.mts.itmo.finalwork.UnitStudentTest","UT02_discountBoundary","UT02: Граница скидки при количестве 2 и 3",""
