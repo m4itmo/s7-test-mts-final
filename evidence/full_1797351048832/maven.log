@@ -1,0 +1,106 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< ru.mts.itmo:release-workshop >--------------------
+[INFO] Building release-workshop 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ release-workshop ---
+[INFO] Deleting /home/lol/study7/itmo-final-work/itmo-final/starter/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ release-workshop ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ release-workshop ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug release 21] to target/classes
+[INFO] /home/lol/study7/itmo-final-work/itmo-final/starter/src/main/java/ru/mts/itmo/finalwork/App.java: /home/lol/study7/itmo-final-work/itmo-final/starter/src/main/java/ru/mts/itmo/finalwork/App.java uses or overrides a deprecated API.
+[INFO] /home/lol/study7/itmo-final-work/itmo-final/starter/src/main/java/ru/mts/itmo/finalwork/App.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ release-workshop ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ release-workshop ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ release-workshop ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[INFO] Running ru.mts.itmo.finalwork.EnvironmentTest
+Playwright Host validation warning: 
+╔══════════════════════════════════════════════════════╗
+║ Host system is missing dependencies to run browsers. ║
+║ Missing libraries:                                   ║
+║     libgtk-4.so.1                                    ║
+║     libgraphene-1.0.so.0                             ║
+║     libicudata.so.74                                 ║
+║     libicui18n.so.74                                 ║
+║     libicuuc.so.74                                   ║
+║     libxml2.so.2                                     ║
+║     libxslt.so.1                                     ║
+║     libwoff2dec.so.1.0.2                             ║
+║     libvpx.so.9                                      ║
+║     libevent-2.1.so.7                                ║
+║     libgstallocators-1.0.so.0                        ║
+║     libgstapp-1.0.so.0                               ║
+║     libgstpbutils-1.0.so.0                           ║
+║     libgstaudio-1.0.so.0                             ║
+║     libgsttag-1.0.so.0                               ║
+║     libgstvideo-1.0.so.0                             ║
+║     libgstgl-1.0.so.0                                ║
+║     libgstcodecparsers-1.0.so.0                      ║
+║     libgstfft-1.0.so.0                               ║
+║     libwebpdemux.so.2                                ║
+║     libavif.so.16                                    ║
+║     libharfbuzz-icu.so.0                             ║
+║     libjpeg.so.8                                     ║
+║     libenchant-2.so.2                                ║
+║     libsecret-1.so.0                                 ║
+║     libhyphen.so.0                                   ║
+║     libwayland-server.so.0                           ║
+║     libmanette-0.2.so.0                              ║
+║     libGLESv2.so.2                                   ║
+╚══════════════════════════════════════════════════════╝
+    at validateDependenciesLinux (/tmp/playwright-java-16400394432845376991/package/lib/server/registry/dependencies.js:269:9)
+    at async Registry._validateHostRequirements (/tmp/playwright-java-16400394432845376991/package/lib/server/registry/index.js:961:14)
+    at async Registry._validateHostRequirementsForExecutableIfNeeded (/tmp/playwright-java-16400394432845376991/package/lib/server/registry/index.js:1083:7)
+    at async Registry.validateHostRequirementsForExecutablesIfNeeded (/tmp/playwright-java-16400394432845376991/package/lib/server/registry/index.js:1072:7)
+    at async i.<anonymous> (/tmp/playwright-java-16400394432845376991/package/lib/cli/program.js:217:7)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.605 s -- in ru.mts.itmo.finalwork.EnvironmentTest
+[INFO] Running ru.mts.itmo.finalwork.ApiStudentTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 s -- in ru.mts.itmo.finalwork.ApiStudentTest
+[INFO] Running ru.mts.itmo.finalwork.UnitStudentTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/lol/.m2/repository/net/bytebuddy/byte-buddy-agent/1.15.4/byte-buddy-agent-1.15.4.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.856 s -- in ru.mts.itmo.finalwork.UnitStudentTest
+[INFO] Running ru.mts.itmo.finalwork.OrderSecurityPersistenceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.399 s -- in ru.mts.itmo.finalwork.OrderSecurityPersistenceTest
+[INFO] Running ru.mts.itmo.finalwork.ContractBoundaryExtraTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.184 s -- in ru.mts.itmo.finalwork.ContractBoundaryExtraTest
+[INFO] Running ru.mts.itmo.finalwork.DbStudentTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in ru.mts.itmo.finalwork.DbStudentTest
+[INFO] Running ru.mts.itmo.finalwork.UiStudentTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.675 s -- in ru.mts.itmo.finalwork.UiStudentTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[WARNING] Corrupted channel by directly writing to native stream in forked JVM 1. See FAQ web page and the dump file /home/lol/study7/itmo-final-work/itmo-final/starter/target/surefire-reports/2026-12-15T16-10-52_314-jvmRun1.dumpstream
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.027 s
+[INFO] Finished at: 2026-12-15T16:11:00Z
+[INFO] ------------------------------------------------------------------------

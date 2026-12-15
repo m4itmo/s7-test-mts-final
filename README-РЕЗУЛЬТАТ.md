@@ -17,14 +17,14 @@ java tools/RunChecks.java full
 java tools/RunChecks.java smoke
 ```
 
-Пути к JDK и Maven приведены для машины, на которой проводилась проверка. В поддерживаемой среде переменная `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE` не нужна. Файлы результатов: `evidence/preflight_1797349406731/`, `evidence/full_1797349722305/`, `evidence/full_1797349739934/`, `evidence/smoke_1797349757675/`.
+Пути к JDK и Maven приведены для машины, на которой проводилась проверка. В поддерживаемой среде переменная `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE` не нужна. Файлы результатов: `evidence/preflight_1797349406731/`, `evidence/full_1797351030567/`, `evidence/full_1797351048832/`, `evidence/smoke_1797351066740/`.
 
 ## CI
 
-Ревизия `e1198d3a6300fd37f0cbf5732d1d09d83fbc42d9`:
+Ревизия `948332df4e9b4a02196ff1f301f911a532f4ee78`:
 
-- Полный набор: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49580784270
-- Контролируемое падение: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49580783431
+- Полный набор: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585929417
+- Контролируемое падение: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585928328
 
 В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Результаты CI соответствуют указанной ревизии, а не последующим изменениям документации.
 
@@ -40,4 +40,4 @@ java tools/LoadProbe.java http://127.0.0.1:18080 100 2
 
 ## Исследование
 
-Короткая проверка с журналом и снимком дефекта находится в `evidence/exploration-session-2026-12-15/`. Фактическое время меньше требуемых 20 минут; это не скрыто и отмечено в отчёте. Старый пробник `evidence/exploration/probe.py` делает HTTP-запросы к запущенному приложению и создаёт в нём заказы.
+Короткие проверки с журналами и снимками дефектов находятся в `evidence/exploration-session-2026-12-15/` и `evidence/exploration-2026-12-15-full/`. Фактическое время меньше требуемых 20 минут; это отмечено в отчёте. Старый пробник `evidence/exploration/probe.py` делает HTTP-запросы к запущенному приложению и создаёт в нём заказы.

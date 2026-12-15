@@ -1,0 +1,11 @@
+{"time": "2026-12-15T16:05:57.166+00:00", "case": "valid JSON padded 16383", "bytes": 16383, "status": 201, "body": {"id": "e589ef48-82da-485b-8b46-effebcd92198", "owner": "alice", "title": "length test", "quantity": 1, "totalRub": 1000, "status": "NEW"}}
+{"time": "2026-12-15T16:05:57.168+00:00", "case": "valid JSON padded 16384", "bytes": 16384, "status": 201, "body": {"id": "9fb0ee13-d5aa-41ab-ac9f-5cd6202e2668", "owner": "alice", "title": "length test", "quantity": 1, "totalRub": 1000, "status": "NEW"}}
+{"time": "2026-12-15T16:05:57.170+00:00", "case": "valid JSON padded 16385", "bytes": 16385, "status": 413, "body": {"message": "Слишком большой запрос", "code": "TOO_LARGE"}}
+{"time": "2026-12-15T16:05:57.171+00:00", "case": "quantity 2147483647", "bytes": 35, "status": 400, "body": {"message": "Количество: целое число от 1 до 5", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.172+00:00", "case": "quantity 2147483648", "bytes": 35, "status": 400, "body": {"message": "Ожидается JSON: title — строка, quantity — целое число", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.173+00:00", "case": "quantity -2147483649", "bytes": 36, "status": 400, "body": {"message": "Ожидается JSON: title — строка, quantity — целое число", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.174+00:00", "case": "quantity 1e0", "bytes": 28, "status": 400, "body": {"message": "Ожидается JSON: title — строка, quantity — целое число", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.175+00:00", "case": "quantity true", "bytes": 29, "status": 400, "body": {"message": "Ожидается JSON: title — строка, quantity — целое число", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.176+00:00", "case": "quantity null", "bytes": 29, "status": 400, "body": {"message": "Ожидается JSON: title — строка, quantity — целое число", "code": "VALIDATION"}}
+{"time": "2026-12-15T16:05:57.178+00:00", "case": "title literal \\u00a0", "bytes": 31, "status": 201, "body": {"id": "b4e2b787-8733-443d-b461-10291178987a", "owner": "alice", "title": " ", "quantity": 1, "totalRub": 1000, "status": "NEW"}}
+{"time": "2026-12-15T16:05:57.179+00:00", "case": "title literal \\u2003", "bytes": 31, "status": 400, "body": {"message": "Название: от 1 до 80 символов после удаления пробелов по краям", "code": "VALIDATION"}}

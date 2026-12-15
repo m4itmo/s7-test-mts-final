@@ -1,0 +1,479 @@
+{
+  "start": "2026-12-15T16:05:39.185+00:00",
+  "end": "2026-12-15T16:05:39.222+00:00",
+  "batch": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a",
+  "results": [
+    {
+      "index": 0,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "4d00ee7b-40a4-4ed8-aecc-e35d7fa276e2",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-0",
+        "quantity": 1,
+        "totalRub": 1000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 1,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "97b4d99f-c333-4588-8695-cda41237ba78",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-1",
+        "quantity": 2,
+        "totalRub": 2000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 2,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "271df2b8-39ec-47d4-8d97-b205334be108",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-2",
+        "quantity": 3,
+        "totalRub": 2700,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 3,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "a1e948d8-8330-437d-8588-a38a2b162244",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-3",
+        "quantity": 4,
+        "totalRub": 3600,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 4,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "cf8dcf49-ee5c-4ab4-bbd5-5cec7ce90302",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-4",
+        "quantity": 5,
+        "totalRub": 4500,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 5,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "13d9a9b3-9eaf-406b-91da-b2f8df97c802",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-5",
+        "quantity": 1,
+        "totalRub": 1000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 6,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "379d3ca6-0d6a-4bf8-83f8-bcc8b5bfd75f",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-6",
+        "quantity": 2,
+        "totalRub": 2000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 7,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "513cf4f3-e850-4481-8a1f-eef81fda3e7c",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-7",
+        "quantity": 3,
+        "totalRub": 2700,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 8,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "e5ef17fd-8d40-4532-abdf-a3dd5da2c74c",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-8",
+        "quantity": 4,
+        "totalRub": 3600,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 9,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "bc6c2cc8-4db8-4445-ba99-e58c392d6ceb",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-9",
+        "quantity": 5,
+        "totalRub": 4500,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 10,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "3cb135c3-3ef7-4a25-a1df-1ea4aff160cd",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-10",
+        "quantity": 1,
+        "totalRub": 1000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 11,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "9b1e8f80-cfba-4dba-af39-24075c232738",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-11",
+        "quantity": 2,
+        "totalRub": 2000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 12,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "2d81e0b2-4f4c-4862-9d31-2a910b4ad477",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-12",
+        "quantity": 3,
+        "totalRub": 2700,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 13,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "a564641c-62f2-4f64-bde0-cabde2771846",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-13",
+        "quantity": 4,
+        "totalRub": 3600,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 14,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "bf1d4b2f-4e59-4c43-a100-4b8c0cf16ae2",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-14",
+        "quantity": 5,
+        "totalRub": 4500,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 15,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "ee855115-b5e8-428a-9d17-09618da1f954",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-15",
+        "quantity": 1,
+        "totalRub": 1000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 16,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "de65f365-99cd-43ab-b1b2-3197379f228c",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-16",
+        "quantity": 2,
+        "totalRub": 2000,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 17,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "8228a45c-3e29-4d9f-b5a6-a3ec5546120e",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-17",
+        "quantity": 3,
+        "totalRub": 2700,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 18,
+      "owner": "alice",
+      "status": 201,
+      "body": {
+        "id": "9eb506df-bbc8-4f46-9be7-1508ca284e68",
+        "owner": "alice",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-18",
+        "quantity": 4,
+        "totalRub": 3600,
+        "status": "NEW"
+      }
+    },
+    {
+      "index": 19,
+      "owner": "bob",
+      "status": 201,
+      "body": {
+        "id": "8a51784e-e49f-40c3-9816-c7e156892bde",
+        "owner": "bob",
+        "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-19",
+        "quantity": 5,
+        "totalRub": 4500,
+        "status": "NEW"
+      }
+    }
+  ],
+  "lists": {
+    "alice": [
+      200,
+      [
+        {
+          "id": "271df2b8-39ec-47d4-8d97-b205334be108",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-2",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "NEW"
+        },
+        {
+          "id": "2d81e0b2-4f4c-4862-9d31-2a910b4ad477",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-12",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "NEW"
+        },
+        {
+          "id": "379d3ca6-0d6a-4bf8-83f8-bcc8b5bfd75f",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-6",
+          "quantity": 2,
+          "totalRub": 2000,
+          "status": "NEW"
+        },
+        {
+          "id": "3cb135c3-3ef7-4a25-a1df-1ea4aff160cd",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-10",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        },
+        {
+          "id": "4d00ee7b-40a4-4ed8-aecc-e35d7fa276e2",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-0",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        },
+        {
+          "id": "5e442a6e-d4e2-41f5-99c2-7f052135b40b",
+          "owner": "alice",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        },
+        {
+          "id": "8fbd9824-4c5f-4b8f-9ca9-e89d842853ba",
+          "owner": "alice",
+          "title": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        },
+        {
+          "id": "93e310d2-d01e-41b1-9d6a-157c4390ecd8",
+          "owner": "alice",
+          "title": "concurrent target",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "CANCELLED"
+        },
+        {
+          "id": "9d657de1-9e29-4419-8811-552e2394965d",
+          "owner": "alice",
+          "title": "Тест отмены",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "CANCELLED"
+        },
+        {
+          "id": "9eb506df-bbc8-4f46-9be7-1508ca284e68",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-18",
+          "quantity": 4,
+          "totalRub": 3600,
+          "status": "NEW"
+        },
+        {
+          "id": "bf1d4b2f-4e59-4c43-a100-4b8c0cf16ae2",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-14",
+          "quantity": 5,
+          "totalRub": 4500,
+          "status": "NEW"
+        },
+        {
+          "id": "cf8dcf49-ee5c-4ab4-bbd5-5cec7ce90302",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-4",
+          "quantity": 5,
+          "totalRub": 4500,
+          "status": "NEW"
+        },
+        {
+          "id": "de65f365-99cd-43ab-b1b2-3197379f228c",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-16",
+          "quantity": 2,
+          "totalRub": 2000,
+          "status": "NEW"
+        },
+        {
+          "id": "e5ef17fd-8d40-4532-abdf-a3dd5da2c74c",
+          "owner": "alice",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-8",
+          "quantity": 4,
+          "totalRub": 3600,
+          "status": "NEW"
+        },
+        {
+          "id": "ed3bd2f3-7ffd-4fe0-b71b-4291e4d5c46f",
+          "owner": "alice",
+          "title": "<img src=x onerror=alert(1)>",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        }
+      ]
+    ],
+    "bob": [
+      200,
+      [
+        {
+          "id": "13d9a9b3-9eaf-406b-91da-b2f8df97c802",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-5",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        },
+        {
+          "id": "513cf4f3-e850-4481-8a1f-eef81fda3e7c",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-7",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "NEW"
+        },
+        {
+          "id": "8228a45c-3e29-4d9f-b5a6-a3ec5546120e",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-17",
+          "quantity": 3,
+          "totalRub": 2700,
+          "status": "NEW"
+        },
+        {
+          "id": "8a51784e-e49f-40c3-9816-c7e156892bde",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-19",
+          "quantity": 5,
+          "totalRub": 4500,
+          "status": "NEW"
+        },
+        {
+          "id": "97b4d99f-c333-4588-8695-cda41237ba78",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-1",
+          "quantity": 2,
+          "totalRub": 2000,
+          "status": "NEW"
+        },
+        {
+          "id": "9b1e8f80-cfba-4dba-af39-24075c232738",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-11",
+          "quantity": 2,
+          "totalRub": 2000,
+          "status": "NEW"
+        },
+        {
+          "id": "a1e948d8-8330-437d-8588-a38a2b162244",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-3",
+          "quantity": 4,
+          "totalRub": 3600,
+          "status": "NEW"
+        },
+        {
+          "id": "a564641c-62f2-4f64-bde0-cabde2771846",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-13",
+          "quantity": 4,
+          "totalRub": 3600,
+          "status": "NEW"
+        },
+        {
+          "id": "bc6c2cc8-4db8-4445-ba99-e58c392d6ceb",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-9",
+          "quantity": 5,
+          "totalRub": 4500,
+          "status": "NEW"
+        },
+        {
+          "id": "ee855115-b5e8-428a-9d17-09618da1f954",
+          "owner": "bob",
+          "title": "batch-2edb4cc9-1d33-4a21-a35b-75ff8a466c7a-15",
+          "quantity": 1,
+          "totalRub": 1000,
+          "status": "NEW"
+        }
+      ]
+    ]
+  }
+}
