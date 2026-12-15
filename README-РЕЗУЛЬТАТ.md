@@ -1,38 +1,43 @@
-# Результаты итоговой работы
+# Запуски и результаты
 
-Основной отчёт — `ОТЧЁТ.md`. Условия и контракт сохранены в `Задание.md` и `Спецификация.md`. Исходные результаты локальных запусков и CSV — в `evidence/`. Материалы **не полностью готовы к сдаче**: нет двух исходов GitLab CI, обязательной 20-минутной исследовательской сессии и проверки стандартного браузера. Все ограничения раскрыты в отчёте.
+Результаты и их интерпретация приведены в `ОТЧЁТ.md`. Ниже - команды и расположение исходных файлов.
 
-## Выполненные команды
+## Локальные прогоны 15 декабря
 
-На машине проверки: Linux x86_64; Eclipse Temurin 21.0.12.1; Maven 3.9.12; Playwright Java 1.56.0. Стандартный запуск на Ubuntu 26.04 не прошёл: Playwright сообщил, что платформа Chromium не поддерживается. Для диагностического прогона использован Chromium 156.0.8078.4 из локального кэша:
+Linux x86_64, Temurin 21.0.12.1, Maven 3.9.12, Playwright 1.56.0, Chromium 141.0.7390.37 build 1194. На данном хосте Ubuntu 26.04 Playwright не определяет сборку автоматически, поэтому использована сборка для Ubuntu 24.04:
 
 ```bash
 export JAVA_HOME=/home/lol/.local/jdks/temurin-21
 export PATH="$JAVA_HOME/bin:/home/lol/.local/tools/apache-maven-3.9.12/bin:$PATH"
-export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
-export WORKSHOP_BROWSER=/home/lol/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome
+export PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64
+mvn -B -ntp test-compile exec:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium"
 java tools/RunChecks.java preflight
 java tools/RunChecks.java full
 java tools/RunChecks.java full
 java tools/RunChecks.java smoke
-java tools/RunChecks.java failure
 ```
 
-Пути к JDK/Maven/браузеру относятся только к машине проверки. `WORKSHOP_BROWSER` — диагностическое отклонение, не эквивалент закреплённого Playwright Chromium. Для стандартного воспроизведения используйте совместимую среду и команды подготовки из `README.md`, не задавая `WORKSHOP_BROWSER`.
+Пути к JDK и Maven приведены для машины, на которой проводилась проверка. В поддерживаемой среде переменная `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE` не нужна. Файлы результатов: `evidence/preflight_1797349406731/`, `evidence/full_1797349722305/`, `evidence/full_1797349739934/`, `evidence/smoke_1797349757675/`.
 
-Для нагрузки в одном терминале запущено приложение:
+## CI
+
+Ревизия `e1198d3a6300fd37f0cbf5732d1d09d83fbc42d9`:
+
+- Полный набор: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49580784270
+- Контролируемое падение: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49580783431
+
+В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Результаты CI соответствуют указанной ревизии, а не последующим изменениям документации.
+
+## Нагрузка
 
 ```bash
-mvn -B -ntp compile exec:java -Dexec.mainClass=ru.mts.itmo.finalwork.App
+mvn -B -ntp compile exec:java -Dapp.port=18080 -Dexec.mainClass=ru.mts.itmo.finalwork.App
+# В другом терминале:
+java tools/LoadProbe.java http://127.0.0.1:18080 100 2
 ```
 
-В другом выполнено:
+Результаты: `evidence/load_1797349467238/`. Приложение хранит данные в памяти, поэтому после остановки заказы исчезают.
 
-```bash
-java tools/LoadProbe.java http://127.0.0.1:8080 100 2
-python3 evidence/exploration/probe.py
-```
+## Исследование
 
-Пробник создаёт данные в локальном приложении, они исчезают после остановки. Для чистого прогона сначала перезапустите приложение. Исторический файл `session.txt` не перезаписывается командой выше.
-
-Режим `failure` намеренно возвращает ненулевой код. Локальный failure не доказывает красный GitLab job: его и успешный job необходимо запустить на выданном runner, сохранить URL/SHA и выгруженные артефакты. Содержимое `evidence` относится к выполненным локальным запускам; дерево `target/`, кэши Maven и браузеров не включены. В исходных результатах Allure и Maven сохраняются диагностические пути исходной машины.
+Короткая проверка с журналом и снимком дефекта находится в `evidence/exploration-session-2026-12-15/`. Фактическое время меньше требуемых 20 минут; это не скрыто и отмечено в отчёте. Старый пробник `evidence/exploration/probe.py` делает HTTP-запросы к запущенному приложению и создаёт в нём заказы.

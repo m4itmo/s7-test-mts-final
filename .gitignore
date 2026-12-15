@@ -1,6 +1,10 @@
 target/
 artifacts/
 .allure/
+__pycache__/
+*.pyc
+evidence/ci/full-e1198d3/
+evidence/ci/failure-e1198d3/
 .playwright/
 .m2/
 .idea/
