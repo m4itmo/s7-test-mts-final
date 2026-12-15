@@ -19,16 +19,23 @@ java tools/RunChecks.java smoke
 
 Пути приведены для машины проверки. В поддерживаемой среде override и явный путь браузера могут не понадобиться. Preflight и старые прогоны: `evidence/preflight_1797349406731/`, `evidence/full_1797351030567/`, `evidence/full_1797351048832/`, `evidence/smoke_1797351066740/`.
 
-После исправлений на текущем рабочем состоянии выполнены RunChecks [full](evidence/full_1797357045836/summary.properties): 26/26, из них [7/7 UI-регрессий](evidence/full_1797357045836/surefire-reports/ru.mts.itmo.finalwork.UiRaceRegressionTest.txt), и [smoke](evidence/smoke_1797357077190/summary.properties): 3/3; ошибок и пропусков нет, Allure построен. В evidence скопированы компактные сводки и текстовые отчёты Surefire; полные локальные артефакты остаются в игнорируемом `artifacts/`. Это один full и один smoke текущего состояния, не повторные full и не CI.
+После исправлений локально выполнены RunChecks [full](evidence/full_1797357045836/summary.properties): 26/26, из них [7/7 UI-регрессий](evidence/full_1797357045836/surefire-reports/ru.mts.itmo.finalwork.UiRaceRegressionTest.txt), и [smoke](evidence/smoke_1797357077190/summary.properties): 3/3; ошибок и пропусков нет, Allure построен. В evidence скопированы компактные сводки и текстовые отчёты Surefire; полные локальные артефакты остаются в игнорируемом `artifacts/`. Это один локальный full и один smoke, не повторные full и не CI.
 
 ## CI
 
-Ревизия `948332df4e9b4a02196ff1f301f911a532f4ee78`:
+Опубликованная проверенная ревизия `f7f65e95217e52c4eecd08c21078cfa49bea8854`:
+
+- [Full: 26/26](https://github.com/m4itmo/s7-test-mts-final/actions/runs/49608396641).
+- [Контролируемый failure: 25/26](https://github.com/m4itmo/s7-test-mts-final/actions/runs/49608429847): намеренно упал `EnvironmentTest.pipelineSignal` при `demo.fail=true`; шаг загрузки отчётов выполнен успешно. В Ubuntu CI используется штатный Chromium.
+
+Результаты относятся к указанному SHA; последующий коммит только с документацией запустит собственный CI.
+
+Историческая ревизия `948332df4e9b4a02196ff1f301f911a532f4ee78`:
 
 - Полный набор: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585929417
 - Контролируемое падение: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585928328
 
-В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Результаты CI соответствуют указанной ревизии, а не последующим локальным исправлениям UI и новым тестам. Успешный CI сдаваемого состояния пока не подтверждён.
+В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Эти исторические результаты относятся только к ревизии `948332d` и не включают последующие исправления UI и новые тесты.
 
 ## Нагрузка
 
