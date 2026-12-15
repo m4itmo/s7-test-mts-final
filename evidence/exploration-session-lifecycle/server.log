@@ -1,0 +1,9 @@
+[INFO] Scanning for projects...
+[INFO]
+[INFO] --------------------< ru.mts.itmo:release-workshop >--------------------
+[INFO] Building release-workshop 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- exec:3.5.0:java (default-cli) @ release-workshop ---
+Учебное приложение: http://127.0.0.1:18761 — данные сбрасываются после остановки.

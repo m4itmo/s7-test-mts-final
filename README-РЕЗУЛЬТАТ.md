@@ -10,14 +10,16 @@ Linux x86_64, Temurin 21.0.12.1, Maven 3.9.12, Playwright 1.56.0, Chromium 141.0
 export JAVA_HOME=/home/lol/.local/jdks/temurin-21
 export PATH="$JAVA_HOME/bin:/home/lol/.local/tools/apache-maven-3.9.12/bin:$PATH"
 export PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64
+export WORKSHOP_BROWSER=/home/lol/.cache/ms-playwright/chromium-1194/chrome-linux/chrome
 mvn -B -ntp test-compile exec:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium"
 java tools/RunChecks.java preflight
-java tools/RunChecks.java full
 java tools/RunChecks.java full
 java tools/RunChecks.java smoke
 ```
 
-Пути к JDK и Maven приведены для машины, на которой проводилась проверка. В поддерживаемой среде переменная `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE` не нужна. Файлы результатов: `evidence/preflight_1797349406731/`, `evidence/full_1797351030567/`, `evidence/full_1797351048832/`, `evidence/smoke_1797351066740/`.
+Пути приведены для машины проверки. В поддерживаемой среде override и явный путь браузера могут не понадобиться. Preflight и старые прогоны: `evidence/preflight_1797349406731/`, `evidence/full_1797351030567/`, `evidence/full_1797351048832/`, `evidence/smoke_1797351066740/`.
+
+После исправлений на текущем рабочем состоянии выполнены RunChecks [full](evidence/full_1797357045836/summary.properties): 26/26, из них [7/7 UI-регрессий](evidence/full_1797357045836/surefire-reports/ru.mts.itmo.finalwork.UiRaceRegressionTest.txt), и [smoke](evidence/smoke_1797357077190/summary.properties): 3/3; ошибок и пропусков нет, Allure построен. В evidence скопированы компактные сводки и текстовые отчёты Surefire; полные локальные артефакты остаются в игнорируемом `artifacts/`. Это один full и один smoke текущего состояния, не повторные full и не CI.
 
 ## CI
 
@@ -26,7 +28,7 @@ java tools/RunChecks.java smoke
 - Полный набор: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585929417
 - Контролируемое падение: https://github.com/m4itmo/s7-test-mts-final/actions/runs/49585928328
 
-В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Результаты CI соответствуют указанной ревизии, а не последующим изменениям документации.
+В обоих случаях архив артефактов скачан и помещён в `evidence/ci/`. При контролируемом падении неуспешен именно `pipelineSignal`, шаг загрузки отчётов выполнен. Результаты CI соответствуют указанной ревизии, а не последующим локальным исправлениям UI и новым тестам. Успешный CI сдаваемого состояния пока не подтверждён.
 
 ## Нагрузка
 
@@ -40,4 +42,4 @@ java tools/LoadProbe.java http://127.0.0.1:18080 100 2
 
 ## Исследование
 
-Короткие проверки с журналами и снимками дефектов находятся в `evidence/exploration-session-2026-12-15/` и `evidence/exploration-2026-12-15-full/`. Фактическое время меньше требуемых 20 минут; это отмечено в отчёте. Старый пробник `evidence/exploration/probe.py` делает HTTP-запросы к запущенному приложению и создаёт в нём заказы.
+[Итоговая сессия](evidence/exploration-final-20min/report.md): окно 24 мин 35,615 с, 85 автоматизированных запросов с интервалами не менее 15 с и браузерные проверки. Значительная часть окна — ожидание; это не подтверждает 20 минут непрерывного активного исследования человеком. SHA-256 исследованного `index.html` совпадает с текущим: `0f9b9e1aae87b268bcebb2d9117c06ec0a974183f03252ea6ca652ea76daa691`; это не доказывает совпадение всех исходников. Предыдущие короткие сессии и проверка API старой версии сохранены в `evidence/`. Старый пробник `evidence/exploration/probe.py` создаёт заказы в запущенном приложении.
